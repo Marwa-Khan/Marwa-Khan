@@ -13,7 +13,7 @@
 
 ### 🎓 About Me
 
-🤖 Master’s student in **Software Engineering and Information Systems** at the University of Oulu
+🤖 MSc graduate in **Software Engineering and Information Systems** from the University of Oulu
 
 💡 Passionate about Artificial Intelligence, Large Language Models (LLMs), and their applications in software development
 
